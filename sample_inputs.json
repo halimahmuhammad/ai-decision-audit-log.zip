@@ -1,0 +1,20 @@
+[
+  {
+    "id": "DEC-2001",
+    "category": "vendor_payment",
+    "amount": 245,
+    "description": "Engraved council desk tag set"
+  },
+  {
+    "id": "DEC-2002",
+    "category": "vendor_payment",
+    "amount": 8500,
+    "description": "Large print run for event signage"
+  },
+  {
+    "id": "DEC-2003",
+    "category": "bank_change",
+    "amount": 0,
+    "description": "Update bank routing for vendor ACH payments"
+  }
+]
